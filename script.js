@@ -44,36 +44,36 @@ document.addEventListener('DOMContentLoaded', function() {
             icon: 'fas fa-church',
             time: '8:00 AM & 10:30 AM',
             description: 'Join us for powerful worship, prayer, and biblical teaching that transforms lives.',
-            location: 'Main Sanctuary'
+            location: 'Church Auditorium'
         },
         {
             title: 'Digging Deep',
             icon: 'fas fa-book-bible',
-            time: 'Tuesday 6:30 PM',
+            time: 'Tuesday 6 - 7 PM',
             description: 'Deep dive into God\'s Word with interactive study and group discussions.',
-            location: 'Fellowship Hall'
+            location: 'Church Auditorium'
         },
         {
-            title: 'Prayer Meeting',
+            title: 'Faith Clinic',
             icon: 'fas fa-pray',
-            time: 'Friday 7:00 PM',
+            time: 'Thursday 6 - 7 PM',
             description: 'Corporate prayer and intercession for our church, community, and nations.',
-            location: 'Prayer Chapel'
+            location: 'Church Auditorium'
         },
         {
             title: 'Youth Service',
             icon: 'fas fa-users',
             time: 'Sunday 8:00 AM',
             description: 'Dynamic worship and relevant teaching for teenagers and young adults.',
-            location: 'Church auditorium'
+            location: 'Church Auditorium'
         },
-        // {
-        //     title: 'Children\'s Church',
-        //     icon: 'fas fa-child',
-        //     time: 'Sunday 10:30 AM',
-        //     description: 'Fun, age-appropriate Bible teaching and activities for children.',
-        //     location: 'Children\'s Wing'
-        // },
+        {
+            title: 'Vigil',
+            icon: 'fas fa-child',
+            time: 'Friday 10:00 PM',
+            description: 'Vigil service for families.',
+            location: 'Church Auditorium'
+        },
         // {
         //     title: 'Men\'s Fellowship',
         //     icon: 'fas fa-person',
