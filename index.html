@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RCCG Praise Pavilion Parish | Living to Please God</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="assets/RCCG LOGO.jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                   <img class="logo-icon" src="assets/RCCG LOGO.jpeg" alt="Logo">
+                    <div class="logo-text">
+                        <h1>RCCG Praise Pavilion Parish</h1>
+                        <p>Living to please God, serving humanity</p>
+                    </div>
+                </div>
+                           
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                    <span class="hamburger"></span>
+                </button>
+                
+                <nav class="main-nav" id="mainNav">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link active">Home</a></li>
+                        <li><a href="#about" class="nav-link">About Us</a></li>
+                        <li><a href="#services" class="nav-link">Services</a></li>
+                        <li><a href="#events" class="nav-link">Events</a></li>
+                        <li><a href="#sermons" class="nav-link">Sermons</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                        <li><a href="#give" class="nav-link btn-donate">Give Online</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay">
+            <div class="container">
+                <div class="hero-content">
+                    <h2 class="hero-title">Welcome to Our Church Family</h2>
+                    <p class="hero-subtitle">A place of worship, fellowship, and spiritual growth in Christ</p>
+                    <div class="hero-buttons">
+                        <a href="#services" class="btn btn-primary">Join Our Service</a>
+                        <a href="#about" class="btn btn-secondary">Learn More</a>
+                    </div>
+                    <div class="service-times">
+                        <h3>Service Times</h3>
+                        <div class="times-grid">
+                            <div class="time-item">
+                                <i class="fas fa-church"></i>
+                                <div>
+                                    <h4>First service and Second service Sunday Worship</h4>
+                                    <p>8:00 AM & 10:30 AM</p>
+                                </div>
+                            </div>
+                            <div class="time-item">
+                                <i class="fas fa-book-bible"></i>
+                                <div>
+                                    <h4>Digging deep</h4>
+                                    <p>Tuesday 6:30 PM</p>
+                                </div>
+                            </div>
+                            <div class="time-item">
+                                <i class="fas fa-pray"></i>
+                                <div>
+                                    <h4>Prayer Meeting</h4>
+                                    <p>Friday 7:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <h2 class="section-title">About Our Church</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-cross"></i>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>To make disciples of all nations, teaching them to obey everything Jesus commanded.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>A church where everyone experiences God's love and grows in faith and service.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Our Values</h3>
+                    <p>Faith, Love, Integrity, Service, Excellence, and Unity in Christ.</p>
+                </div>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Welcome to RCCG Praise Pavilion Parish</h3>
+                    <p>We are a vibrant community of believers committed to spreading the gospel of Jesus Christ. As part of the Redeemed Christian Church of God worldwide, we strive to create an atmosphere where God's presence is tangible and lives are transformed.</p>
+                    <p>Our church is more than a building; it's a family. We believe in the power of prayer, worship, and fellowship to build a strong community of faith that reflects God's love and grace to the world around us.</p>
+                    <a href="#contact" class="btn btn-primary">Visit Us This Sunday</a>
+                </div>
+                <div class="about-image">
+                    <img src="assets/pastormain.jpeg" alt="Church congregation worshiping" >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services-section bg-light" id="services">
+        <div class="container">
+            <h2 class="section-title">Weekly and Monthly Services</h2>
+            <div class="services-grid" id="servicesContainer">
+                <!-- Services will be loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="section events-section" id="events">
+        <div class="container">
+            <h2 class="section-title">Upcoming Events</h2>
+            <div class="events-filter">
+                <button class="filter-btn active" data-filter="all">All Events</button>
+                <button class="filter-btn" data-filter="weekly">Weekly</button>
+                <button class="filter-btn" data-filter="special">Special</button>
+                <button class="filter-btn" data-filter="community">Community</button>
+            </div>
+            <div class="events-grid" id="eventsContainer">
+                <!-- Events will be loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sermons Section -->
+    <section class="section sermons-section bg-light" id="sermons">
+        <div class="container">
+            <h2 class="section-title">Recent Sermons</h2>
+            <div class="sermons-slider">
+                <div class="sermon-card">
+                    <div class="sermon-image">
+                        <img src="assets/Pastor Pic.jpeg" alt="Pastor teaching">
+                    </div>
+                    <div class="sermon-content">
+                        <h3>The Power of Faith</h3>
+                        <p class="sermon-meta">Pastor Segun Oluwasuyi <br>Senior Pastor • January 11, 2026</p>
+                        <p class="sermon-excerpt">Exploring how faith moves mountains in our daily lives...</p>
+                        <div class="sermon-actions">
+                            <button class="btn-audio" onclick="playAudio('sermon1')">
+                                <i class="fas fa-play"></i> Listen
+                            </button>
+                            <button class="btn-video" onclick="playVideo('sermon1')">
+                                <i class="fas fa-video"></i> Watch
+                            </button>
+                            <button class="btn-download" onclick="downloadSermon('sermon1')">
+                                <i class="fas fa-download"></i> Download
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- More sermon cards would be here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>80 Oyemekun St, Ifako-Ijaiye, Lagos 101232<br>Lagos, Nigeria</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+234 812 345 6789<br>+234 908 765 4321</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>praisepavillionp@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="map-placeholder" id="mapContainer">
+                        <div class="map-overlay">
+                            <button class="btn btn-primary" onclick="openMap()">
+                                <i class="fas fa-map"></i> 80 Oyemekun St, Ifako-Ijaiye, Lagos 101232, Lagos
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                            <div class="error-message" id="nameError"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                            <div class="error-message" id="emailError"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Your Phone">
+                        </div>
+                        <div class="form-group">
+                            <select id="subject" required>
+                                <option value="">Select Subject</option>
+                                <option value="prayer">Prayer Request</option>
+                                <option value="visit">Planning a Visit</option>
+                                <option value="question">General Question</option>
+                                <option value="volunteer">Volunteer Opportunity</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                            <div class="error-message" id="messageError"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                        <div class="form-message" id="formMessage"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>RCCG Praise Pavilion</h3>
+                    <p>A place where God's presence dwells and lives are transformed through the power of the Gospel.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#events">Events Calendar</a></li>
+                        <li><a href="#sermons">Sermons</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Online Giving</a></li>
+                        <li><a href="#">Prayer Request</a></li>
+                        <li><a href="#">Ministries</a></li>
+                        <li><a href="#">Bible Reading Plan</a></li>
+                        <li><a href="#">Daily Devotional</a></li>
+                        <li><a href="#">Church Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to get weekly updates and church news.</p>
+                    <form id="newsletterForm" class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit" class="btn-newsletter">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> RCCG Praise Pavilion Parish. All Rights Reserved.</p>
+                <p>Powered by Faith in Christ Jesus</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="script.js"></script>
+</body>
+</html>
